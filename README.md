@@ -1,22 +1,24 @@
-# 👨‍💻 Badal Baboo | Aspiring Data Analyst & Data Scientist  
+# 👨‍💻 Badal Baboo | AI Engineer 
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E8B57,100:1E90FF&height=200&section=header&text=Welcome%20to%20My%20GitHub!&fontSize=40&fontColor=ffffff&animation=fadeIn)  
 
 ## 👋 About Me  
-🔹 Aspiring **Data Analyst** | Exploring **Data Science & GenAI**  
-🔹 Skilled in **Python, SQL, Power BI, Machine Learning , NLP**  
-🔹 Passionate about **turning data into real-world insights**  
+🔹 **AI Engineer** | Specializing in **Machine Learning, Deep Learning & Agentic AI**  
+🔹 Skilled in **Python, PyTorch, TensorFlow, LangChain, and LangGraph**  
+🔹 Experienced in bridging software and edge data: from **Cloud Telemetry** to **AI-driven Analytics**  
+🔹 Passionate about **architecting intelligent systems and building scalable AI solutions**  
 
 ---
 
 ## 🛠️ Tech Stack  
-💻 **Languages & Tools:**  
+💻 **Languages & Core Tools:**  
 <p align="center">  
-  <img src="https://skillicons.dev/icons?i=python,mysql,pandas,numpy,sklearn,tensorflow,pytorch,git,github,html,css,tableau" />  
+  <img src="https://skillicons.dev/icons?i=python,mysql,pandas,numpy,sklearn,tensorflow,pytorch,supabase,git,github,html,css" />  
 </p>  
 
-📊 **Data Visualization & BI:**  
-- Power BI | Matplotlib | Seaborn  
+🧠 **AI & Frameworks:** LangChain | LangGraph | CNNs, ANNs & RNNs | LLMs & GenAI  
+⚙️ **Cloud & IoT Integrations:** ThingsBoard | Supabase | Edge Functions | Soliscada & PLCs  
+📊 **Data Visualization:** Power BI | Matplotlib | Seaborn  
 
 ---
 
@@ -28,18 +30,20 @@
 
 ---
 
-## 🚀 Featured Projects  
+## 🚀 Featured Projects & Work  
+🔹 **Agentic AI & Neural Networks** 🧠 – Building and optimizing advanced LLM workflows using LangChain and LangGraph for real-world applications.  
+🔹 **IoT Cloud Telemetry System** ☁️📡 – Engineered a pipeline extracting real-time sensor data from ThingsBoard, utilizing Edge Functions to insert telemetry into a Supabase database.  
+🔹 **Smart Gas Leak Detection System** 🚨 – Hardware-software integration utilizing ESP32 and MQ-6 sensors to process and monitor precise parts-per-million methane levels.  
 🔹 **Sleep Disorder Detection using AI** 🛌💡 – ML project analyzing physiological patterns to classify sleep disorders.  
-🔹 **InfrontJob.com** 💼 – Job updates & opportunities platform designed to help aspirants find relevant govt & private jobs.  
-🔹 **AI-driven Sentiment Analyzer** 🧠💬 – NLP + ML model to detect and visualize sentiment from text data.  
- 
+🔹 **Academic Research (Sustainable Finance)** 📝🌱 – Authored and published research exploring the intersection of environmental economics and sustainable finance.  
+🔹 **InfrontJob.com** 💼 – Job updates platform designed to help aspirants find relevant government & private opportunities.  
 
 ---
 
 ## 🌱 Current Focus  
-📌 Practicing **Deep Learning & GenAI**  
-📌 Building **real-world data projects**  
-📌 Exploring **Generative AI applications**  
+📌 Architecting **Agentic AI workflows** with modern frameworks  
+📌 Scaling **Cloud Telemetry** and edge-to-database pipelines  
+📌 Exploring advanced applications of **Deep Learning & Generative AI**  
 
 ---
 
@@ -75,4 +79,4 @@
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:2E8B57&height=100&section=footer)  
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:2E8B57&height=100&section=footer)
